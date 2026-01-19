@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css">
+    <title>Thanh Toán - Do An Cuoi Ky</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e8eef5 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .checkout-header {
+            background: #fff;
+            padding: 25px 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .checkout-header h1 {
+            color: #2c3e50;
+            font-size: 28px;
+            font-weight: 700;
+            text-align: center;
+        }
+
+        .close-btn {
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: #f0f0f0;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            font-size: 24px;
+            cursor: pointer;
+            color: #666;
+            transition: all 0.3s;
+        }
+
+        .close-btn:hover {
+            background: #e74c3c;
+            color: #fff;
+            transform: translateY(-50%) rotate(90deg);
+        }
+
+        .checkout-content {
+            display: grid;
+            grid-template-columns: 1fr 420px;
+            gap: 30px;
+        }
+
+        .form-section {
+            background: #fff;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .form-section h2 {
+            color: #2c3e50;
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #088178;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        .form-section h2::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 8px;
+            height: 28px;
+            background: linear-gradient(135deg, #088178 0%, #0ad18f 100%);
+            border-radius: 4px;
+        }
+
+        .form-group {
+            margin-bottom: 22px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #34495e;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .required {
+            color: #e74c3c;
+            margin-left: 3px;
+        }
+
+        input[type="text"],
+        input[type="tel"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 13px 16px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 15px;
+            transition: all 0.3s;
+            font-family: inherit;
+            background: #fafafa;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #088178;
+            background: #fff;
+            box-shadow: 0 0 0 3px rgba(8, 129, 120, 0.1);
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .payment-methods {
+            display: grid;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .payment-option {
+            display: flex;
+            align-items: center;
+            padding: 16px 18px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s;
+            background: #fafafa;
+        }
+
+        .payment-option:hover {
+            border-color: #088178;
+            background: #f0f9f8;
+            transform: translateX(5px);
+        }
+
+        .payment-option input[type="radio"] {
+            width: 20px;
+            height: 20px;
+            margin-right: 12px;
+            cursor: pointer;
+            accent-color: #088178;
+        }
+
+        .payment-option label {
+            margin: 0;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .payment-option.selected {
+            border-color: #088178;
+            background: linear-gradient(135deg, #f0f9f8 0%, #e8f5f3 100%);
+            box-shadow: 0 2px 8px rgba(8, 129, 120, 0.2);
+        }
+
+        .order-summary {
+            background: #fff;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+            height: fit-content;
+            position: sticky;
+            top: 20px;
+        }
+
+        .order-summary h2 {
+            color: #2c3e50;
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #088178;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        .order-summary h2::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 8px;
+            height: 28px;
+            background: linear-gradient(135deg, #088178 0%, #0ad18f 100%);
+            border-radius: 4px;
+        }
+
+        .order-item {
+            display: flex;
+            gap: 15px;
+            padding: 18px;
+            background: #fafafa;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            transition: all 0.3s;
+        }
+
+        .order-item:hover {
+            background: #f0f9f8;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        .order-item img {
+            width: 80px;
+            height: 80px;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+
+        .item-details {
+            flex: 1;
+        }
+
+        .item-name {
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 6px;
+            font-size: 15px;
+        }
+
+        .item-quantity {
+            color: #7f8c8d;
+            font-size: 13px;
+            margin-bottom: 6px;
+        }
+
+        .item-price {
+            color: #088178;
+            font-weight: 700;
+            font-size: 16px;
+        }
+
+        .summary-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 14px 0;
+            color: #5a6c7d;
+            font-size: 15px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .summary-row span:last-child {
+            font-weight: 600;
+        }
+
+        .summary-total {
+            border-top: 3px solid #088178;
+            border-bottom: none;
+            margin-top: 15px;
+            padding-top: 20px;
+            font-size: 20px;
+            font-weight: 700;
+            color: #088178;
+        }
+
+        .checkout-btn {
+            width: 100%;
+            padding: 18px;
+            background: linear-gradient(135deg, #088178 0%, #0ad18f 100%);
+            color: #fff;
+            border: none;
+            border-radius: 10px;
+            font-size: 17px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-top: 25px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .checkout-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(8, 129, 120, 0.4);
+        }
+
+        .checkout-btn:active {
+            transform: translateY(-1px);
+        }
+
+        /* Success Modal */
+        .success-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            z-index: 9999;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .success-modal.show {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .success-content {
+            background: #fff;
+            padding: 50px 40px;
+            border-radius: 20px;
+            text-align: center;
+            max-width: 500px;
+            width: 90%;
+            animation: slideUp 0.5s ease;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        .success-icon {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, #088178 0%, #0ad18f 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 30px;
+            animation: scaleIn 0.5s ease 0.3s both;
+        }
+
+        .success-icon i {
+            font-size: 50px;
+            color: #fff;
+        }
+
+        .success-content h2 {
+            color: #2c3e50;
+            font-size: 32px;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .success-content p {
+            color: #7f8c8d;
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        .order-number {
+            background: #f0f9f8;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px 0;
+            color: #088178;
+            font-weight: 700;
+            font-size: 18px;
+        }
+
+        .redirect-info {
+            color: #95a5a6;
+            font-size: 14px;
+            margin-top: 20px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideUp {
+            from {
+                transform: translateY(50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes scaleIn {
+            from {
+                transform: scale(0);
+            }
+            to {
+                transform: scale(1);
+            }
+        }
+
+        @media (max-width: 968px) {
+            .checkout-content {
+                grid-template-columns: 1fr;
+            }
+
+            .order-summary {
+                position: static;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .checkout-header h1 {
+                font-size: 22px;
+            }
+
+            .success-content {
+                padding: 40px 30px;
+            }
+
+            .success-content h2 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="checkout-header">
+            <a href="./Giohang.html" class="close-btn">
+    <i class="fa-solid fa-xmark"></i>
+</a>
+            <h1>Thông Tin Thanh Toán</h1>
+        </div>
+
+        <div class="checkout-content">
+            <!-- Form thông tin -->
+            <div class="form-section">
+                <h2>Thông Tin Người Nhận</h2>
+                
+                <div class="form-group">
+                    <label>Họ và Tên <span class="required">*</span></label>
+                    <input type="text" id="fullname" placeholder="Nguyễn Văn A" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Số Điện Thoại <span class="required">*</span></label>
+                        <input type="tel" id="phone" placeholder="0123456789" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" id="email" placeholder="example@email.com">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Địa Chỉ <span class="required">*</span></label>
+                    <input type="text" id="address" placeholder="Số nhà, tên đường" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Tỉnh/Thành Phố <span class="required">*</span></label>
+                        <select id="city" required>
+                            <option value="">Chọn Tỉnh/Thành Phố</option>
+                            <option value="hanoi">Hà Nội</option>
+                            <option value="hcm">TP. Hồ Chí Minh</option>
+                            <option value="danang">Đà Nẵng</option>
+                            <option value="thanhhoa">Thanh Hóa</option>
+                            <option value="nghean">Nghệ An</option>
+                            <option value="hoangmai">Hoàng Mai</option>
+                            <option value="vinh">TP. Vinh</option>
+                            <option value="haiphong">Hải Phòng</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Quận/Huyện <span class="required">*</span></label>
+                        <select id="district" required>
+                            <option value="">Chọn Quận/Huyện</option>
+                            <option value="quan1">Quỳnh Lưu</option>
+                            <option value="quan2">Nghi Lộc</option>
+                            <option value="quan3">Nam Đàn</option>
+                            <option value="quan3">Yên Thành</option>
+                            <option value="quan3">Con Cuông</option>
+                            <option value="quan3">Yên Định</option>
+                            <option value="quan3">Diễn Châu</option>
+                            <option value="quan3">Thanh Chương</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Ghi Chú</label>
+                    <textarea id="note" placeholder="Ghi chú về đơn hàng (tùy chọn)"></textarea>
+                </div>
+
+                <h2 style="margin-top: 30px;">Phương Thức Thanh Toán</h2>
+                
+                <div class="payment-methods">
+                    <div class="payment-option selected">
+                        <input type="radio" name="payment" value="cod" id="cod" checked>
+                        <label for="cod"><i class="fa-solid fa-money-bill-1-wave" style="color: #0ad18f;"></i> Thanh toán khi nhận hàng (COD)</label>
+                    </div>
+                    <div class="payment-option">
+                        <input type="radio" name="payment" value="bank" id="bank">
+                        <label for="bank"><i class="fa-solid fa-building-columns" style="color: #74C0FC;"></i> Chuyển khoản ngân hàng</label>
+                    </div>
+                    <div class="payment-option">
+                        <input type="radio" name="payment" value="momo" id="momo">
+                        <label for="momo"><i class="fa-solid fa-piggy-bank" style="color: #FFD43B;"></i> Ví MoMo</label>
+                    </div>
+                    <div class="payment-option">
+                        <input type="radio" name="payment" value="card" id="card">
+                        <label for="card"><i class="fa-solid fa-credit-card" style="color: #74C0FC;"></i> Thẻ tín dụng/ghi nợ</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tóm tắt đơn hàng -->
+            <div class="order-summary">
+                <h2>Đơn Hàng Của Bạn</h2>
+                
+                <div id="orderItems"></div>
+
+                <div class="summary-row">
+                    <span>Tạm tính:</span>
+                    <span id="subtotal">0 ₫</span>
+                </div>
+                <div class="summary-row">
+                    <span>Phí vận chuyển:</span>
+                    <span style="color: #27ae60; font-weight: 700;">Miễn phí ✓</span>
+                </div>
+                <div class="summary-row">
+                    <span>Giảm giá:</span>
+                    <span style="color: #e74c3c;">-0 ₫</span>
+                </div>
+                
+                <div class="summary-row summary-total">
+                    <span>Tổng cộng:</span>
+                    <span id="totalPrice">0 ₫</span>
+                </div>
+
+                <button class="checkout-btn" onclick="placeOrder()">
+                    <i class="fas fa-check-circle"></i> Đặt Hàng Ngay
+                </button>
+                
+                <p style="text-align: center; color: #7f8c8d; font-size: 12px; margin-top: 15px; line-height: 1.6;">
+                    Bằng cách đặt hàng, bạn đồng ý với<br>
+                    <a href="#" style="color: #088178; text-decoration: none; font-weight: 600;">Điều khoản sử dụng</a> của chúng tôi
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="success-modal" id="successModal">
+        <div class="success-content">
+            <div class="success-icon">
+                <i class="fas fa-check"></i>
+            </div>
+            <h2>Cảm ơn bạn đã đặt hàng!</h2>
+            <p>Đơn hàng của bạn đã được tiếp nhận thành công.</p>
+            <div class="order-number">
+                Mã đơn hàng: <span id="orderCode"></span>
+            </div>
+            <p>Chúng tôi sẽ liên hệ với bạn trong thời gian sớm nhất.</p>
+            <p class="redirect-info">Tự động chuyển về giỏ hàng sau <span id="countdown">3</span> giây...</p>
+        </div>
+    </div>
+
+<script src="js/cart.js"></script>
+<script src="js/product.js"></script>
+
+</body>
+</html>

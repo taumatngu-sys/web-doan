@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>DO AN CUOI KY</title>
+  </head>
+  <body>
+
+    <div class="top-banner">
+      <i class="fa-solid fa-plane"></i> Miễn phí vận chuyển cho đơn hàng từ
+      500.000đ <i class="fa-thin fa-plane-arrival"></i> • Giảm giá 20% toàn bộ
+      BST Xuân Hè 2024
+    </div>
+
+    <!-- Header với icon mạng xã hội -->
+    <div class="header">
+      <div class="contact-info">
+        <span> <i class="fa-solid fa-phone"></i> Hotline: 1234 56789</span>
+        <span> <i class="fa-solid fa-envelope"></i> DaiThienTheGioi@gmail.com</span>
+      </div>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook" title="Facebook"></i></a>
+        <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram" title="Instagram"></i></a>
+        <a href="https://www.youtube.com/"><i class="fa-brands fa-youtube" title="YouTube"></i></a>
+      </div>
+    </div>
+
+
+
+
+
+
+    <!-- Navigation với các icon chức năng -->
+    <nav class="navbar">
+      <div class="logo">
+        <img src="./imge/logo.png" alt="Logo" />
+        <div>
+          
+         <strong style="display: block; margin-bottom: -12px;">FASHION</strong>
+    <small style="font-size: 12px">LUXURY STORE</small>
+        </div>
+
+      </div>
+      <ul class="nav-menu">
+        <li><a href="./index.html">Trang Chủ</a></li>
+        <li><a href="./Sanpham.html">Sản Phẩm 🎀</a></li>
+        <!-- <li><a href="./XuHuong.html">Xu Hướng <span class="badge">Hot</span></a></li>  -->
+        <li><a href="./Blog.html">Blog</a></li>
+        <li><a href="./LienHe.html">Liên Hệ</a></li>
+        
+      </ul>
+
+
+      <div class="nav-icons">
+        <!-- Icon tìm kiếm -->
+        <div class="icon-btn" title="Tìm kiếm">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+
+        <!-- Icon đăng nhập -->
+        <div class="icon-btn" title="Đăng nhập">
+          <i class="fa-solid fa-circle-user"></i>
+        </div>
+
+        <!-- Icon giỏ hàng -->
+        <div class="icon-btn" title="Giỏ hàng">
+          <a href="./Giohang.html"><i class="fa-solid fa-cart-shopping"></i>
+          <span class="icon-count">0</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+
+ <div class="breadcrumb">
+  <a href="index.html">Trang Chủ</a>
+  <span>/</span>
+  <a href="sanpham.html" class="current">Sản Phẩm</a>
+</div>
+
+
+<!-- pro san pham -->
+
+
+<section id="prodetails" class="section-p1">
+    <div class="single-pro-img">
+        <img src="./imge/aonamkhoac.jpg" width="100%" id="MainImg">
+
+        <div class="small-img-group"> 
+            <div class="small-img-col">
+                <img src="./imge/Aonuden.jpg" width="100%" class="small-img" alt=""> 
+            </div>
+            <div class="small-img-col">
+                <img src="./imge/Aonuden.jpg" width="100%" class="small-img" alt=""> 
+            </div>
+            <div class="small-img-col">
+                <img src="./imge/aonamkhoac.jpg" width="100%" class="small-img" alt=""> 
+            </div>
+            <div class="small-img-col">
+                <img src="./imge/Aonuden.jpg" width="100%" class="small-img" alt=""> 
+            </div>
+        </div>
+    </div>
+
+    <div class="single-pro-details">
+        
+        <h4 id="product-name">Thời trang Nam Áo Thun</h4>
+        <h2 id="product-price">219.000vnd</h2>
+        <select> 
+            <option>Chọn kích cỡ</option>
+            <option>XL</option>
+            <option>L</option>
+            <option>M</option>
+        </select>
+
+        <input type="number" value="1" min="1" id="quantity-input">
+<button id="add-to-cart-btn" class="normal">
+  <i class="fa-solid fa-cart-shopping"></i> Thêm Vào Giỏ Hàng
+</button>
+
+
+        <h4>Thông tin chi tiết sản phẩm</h4>
+        <span id="product-desc">Được dệt từ tơ tằm tự nhiên với độ rủ hoàn hảo, tạo hiệu ứng chuyển động theo từng bước chân. Thiết kế cổ áo biến tấu giúp bạn dễ dàng chuyển đổi từ phong cách tối giản sang sự cầu kỳ, sang trọng chỉ trong tích tắc.</span>
+        <div id="product-details" class="product-policy">
+     <div class="policy-item"> <i class="fa-solid fa-circle-check"></i>
+     <span>Còn hàng</span> 
+    </div> 
+    <div class="policy-item"> <i class="fa-solid fa-truck"></i>
+        <span>Miễn phí vận chuyển đơn từ 500k</span>
+     </div> 
+     <div class="policy-item"> <i class="fa-solid fa-rotate-left"></i> 
+        <span>Đổi trả trong 30 ngày</span> </div> 
+    </div>
+    
+    <div class="buy-now-wrapper">
+
+     <button onclick="window.location.href='Giohang.html'">
+          Mua Ngay </button> 
+    </div>
+   </div>
+</section>
+
+
+
+
+    
+    <!-- San pham Product -->
+     <section id="product1" class="section-p1">
+      <h2>Hàng Mới Về</h2>
+      <p>Những sản phẩm được yêu thích nhất</p>
+
+      <div class="pro-container">
+        <div class="pro">
+           <a href="ProShop.html?id=1" class="product-link">
+          <img src="./imge/aonamkhoac.jpg" alt="Ao Nam">
+          </a>
+      <div class="badges">
+    <span class="badge badge-new">Mới</span>
+    <span class="badge badge-discount">-33%</span>
+    <span class="badge badge-hot">Bán Chạy</span>
+       </div>
+        <div class="des">
+           <span> Áo Nam</span>
+           <h5>Áo Sơ Mi Trắng Công Sở</h5>
+           <div class="star">
+            <!-- khai báo ngôi sao -->
+            <i class="fa-solid fa-star"></i>  
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+           </div>
+          <h4>250.000đ <s><small>600.000đ</small></s></h4>
+           </div>
+          
+           <a href="#" class="loongg" onclick="addToCart(1, 'Áo Sơ Mi Trắng Công Sở', 250000, './imge/aonamkhoac.jpg'); return false;">
+  <i class="fa-solid fa-cart-shopping"></i>
+  Thêm vào giỏ hàng
+</a>
+        </div>
+
+        <!--  Áo Nữ-->
+        <div class="pro">
+          <a href="ProShop.html?id=2" class="product-link">
+          <img src="./imge/Chanvay.jpg" alt="Váy nữ">
+          </a>
+      <div class="badges">
+    <span class="badge badge-new">Mới</span>
+
+    <span class="badge badge-hot">Bán Chạy</span>
+       </div>
+        <div class="des">
+           <span> Váy </span>
+           <h5>Váy Công Sở Midi</h5>
+           <div class="star">
+            <!-- khai báo ngôi sao -->
+            <i class="fa-solid fa-star"></i>  
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+           </div>
+           <h4>450.000đ <s><small>699.000đ</small></s></h4>
+           </div>
+         
+           <a href="#" class="loongg" onclick="addToCart(2, 'Váy Công Sở Midi', 450000, './imge/Chanvay.jpg'); return false;">
+  <i class="fa-solid fa-cart-shopping"></i>
+  Thêm vào giỏ hàng
+</a>
+        </div>
+
+        <div class="pro">
+            <a href="ProShop.html?id=3" class="product-link">
+          <img src="./imge/Tuisach.jpg" alt="Túi Sách">
+          </a>
+      <div class="badges">
+    <span class="badge badge-new">Mới</span>
+    <span class="badge badge-discount">-50%</span>
+    <span class="badge badge-hot">Bán Chạy</span>
+       </div>
+        <div class="des">
+           <span> Phụ Kiện</span>
+           <h5>Túi Xách Nữ Da PU</h5>
+           <div class="star">
+            <!-- khai báo ngôi sao -->
+            <i class="fa-solid fa-star"></i>  
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+           </div>
+          <h4>500.000đ <s><small>999.000đ</small></s></h4>
+           </div>
+           
+           <a href="#" class="loongg" onclick="addToCart(3, 'Túi Xách Nữ Da PU', 500000, './imge/Tuisach.jpg'); return false;">
+  <i class="fa-solid fa-cart-shopping"></i>
+  Thêm vào giỏ hàng
+</a>
+        </div>
+
+
+
+        <div class="pro">
+          <a href="ProShop.html?id=5" class="product-link">
+          <img src="./imge/giay.jpg" alt="Giày">
+          </a>
+      <div class="badges">
+    
+    <span class="badge badge-discount">-33%</span>
+    <span class="badge badge-hot">Bán Chạy</span>
+       </div>
+        <div class="des">
+           <span> Giày Dép</span>
+           <h5>Giày Thể Thao Nam</h5>
+           <div class="star">
+            <!-- khai báo ngôi sao -->
+             
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+           </div>
+           <h4>200.000đ <s><small>300.000đ</small></s></h4>
+           </div>
+          
+          <a href="#" class="loongg" onclick="addToCart(5, 'Giày Thể Thao Nam', 200000, './imge/giay.jpg'); return false;">
+  <i class="fa-solid fa-cart-shopping"></i>
+  Thêm vào giỏ hàng
+</a>
+        </div>
+        
+
+        <div class="pro">
+           <a href="ProShop.html?id=6" class="product-link">
+          <img src="./imge/muluoitrai.jpg" alt="Mũ">
+          </a>
+      <div class="badges">
+    <span class="badge badge-discount">-33%</span>
+    
+       </div>
+        <div class="des">
+           <span> Phụ Kiện</span>
+           <h5>Mũ Lưỡi Trai Unisex</h5>
+           <div class="star">
+            <!-- khai báo ngôi sao -->
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+           </div>
+           <h4>100.000đ <s><small>3990.000đ</small></s></h4>
+           </div>
+           
+           
+           <a href="#" class="loongg" onclick="addToCart(9, 'Mũ Lưỡi Trai Unisex', 100000, './imge/muluoitrai.jpg'); return false;">
+  <i class="fa-solid fa-cart-shopping"></i>
+  Thêm vào giỏ hàng
+</a>
+        </div>
+
+        <div class="pro">
+   <a href="ProShop.html?id=16" class="product-link">
+          <img src="imge/295.webp" alt="Váy Nữ">
+          </a>
+      <div class="badges">
+    <span class="badge badge-new">Mới</span>
+  
+    <span class="badge badge-hot">Bán Chạy</span>
+       </div>
+        <div class="des">
+           <span> Váy</span>
+           <h5>Chân Váy ViLa</h5>
+           <div class="star">
+            <!-- khai báo ngôi sao -->
+            <i class="fa-solid fa-star"></i>  
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+           </div>
+           <h4>299.000đ <s><small>399.000đ</small></s></h4>
+           </div>
+         
+           <a href="#" class="loongg" onclick="addToCart(16, 'Chân Váy ViLa', 299000, 'imge/295.webp'); return false;">
+  <i class="fa-solid fa-cart-shopping"></i>
+  Thêm vào giỏ hàng
+</a>
+          </div>   
+         
+       
+          
+          <div class="pro">
+             <a href="ProShop.html?id=14" class="product-link">
+          <img src="imge/81.webp" alt="Ao sơ mi ">
+          </a>
+      <div class="badges">
+    <span class="badge badge-new">Mới</span>
+    <span class="badge badge-discount">-10%</span>
+    <span class="badge badge-hot">Bán Chạy</span>
+       </div>
+        <div class="des">
+           <span> Áo Nam</span>
+           <h5>Áo sơ mi trắng </h5>
+           <div class="star">
+            <!-- khai báo ngôi sao -->
+           
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+           </div>
+           <h4>100.000đ <s><small>199.000đ</small></s></h4>
+           </div>
+         
+                    
+<a href="#" class="loongg" onclick="addToCart(14, 'Áo sơ mi trắng',100000, 'imge/81.webp'); return false;">
+  <i class="fa-solid fa-cart-shopping"></i>
+  Thêm vào giỏ hàng
+</a>
+          </div>   
+         
+<div class="pro">
+   <a href="ProShop.html?id=15" class="product-link">
+          <img src="imge/202.webp" alt="Váy Nữ">
+          </a>
+      <div class="badges">
+    <span class="badge badge-new">Mới</span>
+    <span class="badge badge-discount">-10%</span>
+    <span class="badge badge-hot">Bán Chạy</span>
+       </div>
+        <div class="des">
+           <span> Váy</span>
+           <h5>Váy đen luxury</h5>
+           <div class="star">
+            <!-- khai báo ngôi sao -->
+              
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+           </div>
+           <h4>250.000đ <s><small>300.000đ</small></s></h4>
+           </div>
+          
+ <a href="#" class="loongg" onclick="addToCart(15, 'Váy đen luxury', 250000, 'imge/202.webp'); return false;">
+  <i class="fa-solid fa-cart-shopping"></i>
+  Thêm vào giỏ hàng
+</a>
+          </div>    
+        
+</section>
+
+
+      <!-- giam gia Banner SmaLL-->
+ <section id="banner" class="section-m1">
+  <div class="dungbuonnhe">
+  <h2>Giảm Giá Đặc Biệt</h2> 
+  <h4> Lên đến <span> Giảm 35% </span> cho đơn hàng đầu tiên khi mua tất cả áo nam và phụ kiện.</h4>
+   </div>
+   <div class ="anhnhobeiu">
+    <input type="text" placeholder="Nhập email của bạn.....">
+    <button class="normal">Đăng Ký</button>
+ </div>
+</section>
+
+    
+
+
+
+<!-- Chân Trang -->
+<footer id="Homnay">
+  <!-- Cột thông tin liên hệ -->
+  <div class="Emkhongdihocsao">
+    <div class="header-row">
+    <img class="logo" src="imge/nen.jpeg " alt="Logo">
+    <h1>Fashion Store</h1>
+    </div>
+    <h3>Thời trang cao cấp, phong cách hiện đại. <br>
+    Chất lượng là ưu tiên hàng đầu.</h3>
+    <h4>Thông tin liên hệ</h4>
+    <p>Địa chỉ: Việt Nam, Hoàng Mai</p>
+    <p>Số điện thoại: +123456789 / (+987654321)</p>
+    <p>Giờ: 09:00 - 17:00. Mon-Sat</p>
+    <div class="Angithe">
+      <h4>Theo chúng tôi</h4>
+      <div class="iconnhoem">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-tiktok"></i>
+        <i class="fa-brands fa-youtube"></i>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cột liên hệ -->
+  <div class="Emkhongdihocsao">
+    <h4>Liên Hệ</h4>
+    <a href="#">Về chúng tôi</a>
+    <a href="#">Hotline: 1234 56789</a>
+    <a href="#">DaiThienTheGioi@gmail.com</a>
+    <a href="#">9:00 - 22:00 (Tất cả các ngày)</a>
+    <a href="#">Liên hệ chúng tôi</a>
+  </div>
+
+<div class="Emkhongdihocsao">
+    <h4>Thông tin hữu ích</h4>
+    <a href="#">Trung tâm hỗ trợ</a>
+    <a href="#">Tài liệu hướng dẫn</a>
+    <a href="#">Tài liệu API</a>
+    <a href="#">Hướng Dẫn Mua Hàng</a>
+    <a href="#">Điều khoản & Điều kiện</a>
+  </div>
+
+
+  <!-- Cột tài khoản -->
+  <div class="Emkhongdihocsao">
+    <h4>Tài khoản của chúng tôi</h4>
+    <a href="#">Đăng nhập</a>
+    <a href="#">Xem giỏ hàng</a>
+    <a href="#">Sản phẩm yêu thích</a>
+    <a href="#">Theo dõi đơn hàng</a>
+    <a href="#">Hỗ trợ</a>
+  </div>
+
+  <!-- Cột tải ứng dụng -->
+  <div class="Banhmykhong">
+    <h4>Tải ứng dụng</h4>
+    <p>Từ App Store hoặc Google Play</p>
+    <div class="Khognvuisao">
+      <img src="./imge/google_play.jpg" alt="Google Play">
+      <img src="./imge/apple_store.jpg" alt="Apple Store">
+    </div>
+    <p>Cổng thanh toán an toàn</p>
+    <img src="imge/thanhtoanantoan.png" alt="Cổng Thanh Toán">
+  </div>
+
+
+
+<!-- Chân Trang -->
+<footer id="Homnay">
+  <!-- Cột thông tin liên hệ -->
+  <div class="Emkhongdihocsao">
+    <div class="header-row">
+    <img class="logo" src="imge/nen.jpeg " alt="Logo">
+    <h1>Fashion Store</h1>
+    </div>
+    <h3>Thời trang cao cấp, phong cách hiện đại. <br>
+    Chất lượng là ưu tiên hàng đầu.</h3>
+    <h4>Thông tin liên hệ</h4>
+    <p>Địa chỉ: Việt Nam, Hoàng Mai</p>
+    <p>Số điện thoại: +123456789 / (+987654321)</p>
+    <p>Giờ: 09:00 - 17:00. Mon-Sat</p>
+    <div class="Angithe">
+      <h4>Theo chúng tôi</h4>
+      <div class="iconnhoem">
+        <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://x.com/"><i class="fa-brands fa-twitter"></i></a>
+        <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="https://www.youtube.com/"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cột liên hệ -->
+  <div class="Emkhongdihocsao">
+    <h4>Liên Hệ</h4>
+    <a href="#">Về chúng tôi</a>
+    <a href="#">Hotline: 1234 56789</a>
+    <a href="#">DaiThienTheGioi@gmail.com</a>
+    <a href="#">9:00 - 22:00 (Tất cả các ngày)</a>
+    <a href="#">Liên hệ chúng tôi</a>
+  </div>
+
+<div class="Emkhongdihocsao">
+    <h4>Thông tin hữu ích</h4>
+    <a href="#">Trung tâm hỗ trợ</a>
+    <a href="#">Tài liệu hướng dẫn</a>
+    <a href="#">Tài liệu API</a>
+    <a href="#">Hướng Dẫn Mua Hàng</a>
+    <a href="#">Điều khoản & Điều kiện</a>
+  </div>
+
+
+  <!-- Cột tài khoản -->
+  <div class="Emkhongdihocsao">
+    <h4>Tài khoản của chúng tôi</h4>
+    <a href="#">Đăng nhập</a>
+    <a href="#">Xem giỏ hàng</a>
+    <a href="#">Sản phẩm yêu thích</a>
+    <a href="#">Theo dõi đơn hàng</a>
+    <a href="#">Hỗ trợ</a>
+  </div>
+
+  <!-- Cột tải ứng dụng -->
+  <div class="Banhmykhong">
+    <h4>Tải ứng dụng</h4>
+    <p>Từ App Store hoặc Google Play</p>
+    <div class="Khognvuisao">
+      <img src="./imge/google_play.jpg" alt="Google Play">
+      <img src="./imge/apple_store.jpg" alt="Apple Store">
+    </div>
+    <p>Cổng thanh toán an toàn</p>
+    <img src="imge/thanhtoanantoan.png" alt="Cổng Thanh Toán">
+  </div>
+
+
+
+
+  <!-- Bản quyền -->
+  <div class="Ngungon">
+    <p>© 2026, Khá Bảnh</p>
+  </div>
+</footer>
+
+
+
+<script>
+  
+
+
+
+  
+  // === PHẦN 1: Ảnh nhỏ click thay ảnh lớn (giữ nguyên như bạn có) ===
+  const MainImg = document.getElementById("MainImg");
+  const smallImgs = document.getElementsByClassName("small-img");
+
+  if (MainImg && smallImgs.length > 0) {
+    for (let i = 0; i < smallImgs.length; i++) {
+      smallImgs[i].onclick = function () {
+        MainImg.src = smallImgs[i].src;
+      };
+    }
+  }
+
+  // === PHẦN 2: Dữ liệu sản phẩm với ảnh nhỏ ===
+  const products = {
+    "1": { 
+      name: "Áo Sơ Mi Trắng Công Sở", 
+      price: "250.000đ", 
+      img: "./imge/aonamkhoac.jpg",
+      smallImgs: [
+        "imge/6.webp",
+        "imge/3.webp",
+        "imge/4.webp",
+        "imge/5 (1).webp"
+      ]
+    },
+    "2": { 
+      name: "Váy Công Sở Midi", 
+      price: "450.000đ", 
+      img: "./imge/Chanvay.jpg",
+      smallImgs: [
+        "imge/10.webp",
+        "imge/7.webp",
+        "imge/9.webp",
+        "imge/8.webp"
+      ]
+    },
+    "3": { 
+      name: "Túi Xách Nữ Da PU", 
+      price: "500.000đ", 
+      img: "imge/Tuisach.jpg",
+      smallImgs: [
+        "imge/11.webp",
+        "imge/12.webp",
+        "imge/14.webp",
+        "imge/15.webp"
+      ]
+    },
+    "4": { 
+      name: "Quần Jean Nam Slim Fit", 
+      price: "300.000đ", 
+      img: "imge/quandainu.jpg",
+      smallImgs: [
+       "imge/16.webp",
+       " imge/17.webp ",
+       "imge/18.webp",
+       " imge/19.webp"
+      ]
+    },
+    "5": { 
+      name: "Giày Thể Thao Nam", 
+      price: "200.000đ", 
+      img: "imge/giay.jpg",
+      smallImgs: [
+        "imge/21.webp",
+        "imge/22.webp",
+        "imge/23.webp",
+        "imge/24.webp"
+      ]
+    },
+    "6": { 
+      name: "Mũ Lưỡi Trai Unisex", 
+      price: "100.000đ", 
+      img: "imge/muluoitrai.jpg",
+      smallImgs: [
+        "imge/26.webp",
+        "imge/27.webp",
+        "imge/28.webp",
+        "imge/29.webp"
+      ]
+    },
+    "7": { 
+      name: "Váy Maxi Hoa Nhí", 
+      price: "150.000đ", 
+      img: "imge/vaynu.jpg",
+      smallImgs: [
+        "imge/30.webp",
+        "imge/31.webp",
+        "imge/32.webp",
+        "imge/32.webp"
+      ]
+    },
+    "8": { 
+      name: "Váy Thiết Kế Phối Tay Bồng Màu Xanh Navy Tôn Da Thanh", 
+      price: "150.000đ", 
+      img: "imge/38.webp",
+      smallImgs: [
+        "imge/34.webp",
+        "imge/35.webp",
+        "imge/36.webp",
+        "imge/37.webp"
+      ]
+    },
+    "9": { 
+      name: "Mũ lưới chai quý ông", 
+      price: "300.000đ", 
+      img: "imge/39.webp",
+      smallImgs: [
+        "imge/43.webp",
+        "imge/40.webp",
+        "imge/41.webp",
+        "imge/42.webp"
+      ]
+    },
+    "10": { 
+      name: "Dép Sandal Nữ", 
+      price: "200.000đ", 
+      img: "imge/2.jpg",
+      smallImgs: [
+        "imge/44.webp",
+        "imge/44.webp",
+        "imge/46.webp",
+        "imge/47.webp"
+      ]
+    },
+    "11": { 
+      name: "Váy baby", 
+      price: "299.000đ", 
+      img: "imge/41.webp",
+      smallImgs: [
+        "imge/48.webp",
+        "imge/49.webp",
+        "imge/50.webp",
+        "imge/51.webp"
+      ]
+    },
+    "12": { 
+      name: "Quần Jean Bóng Tối", 
+      price: "199.000đ", 
+      img: "imge/09.webp",
+      smallImgs: [
+        "imge/52.webp",
+        "imge/53.webp",
+        "imge/54.webp",
+        "imge/55.webp"
+      ]
+    },
+    "13": { 
+      name: "Áo đôi đen cao quý", 
+      price: "206.000đ", 
+      img: "imge/102.webp",
+      smallImgs: [
+        "imge/56.webp",
+        "imge/57.webp",
+        "imge/58.webp",
+        "imge/59.webp"
+      ]
+    },
+    "14": { 
+      name: "Áo sơ mi trắng", 
+      price: "100.000đ", 
+      img: "imge/81.webp",
+      smallImgs: [
+        "imge/70.webp",
+        "imge/72.webp",
+        "imge/72.webp",
+        "imge/73.webp"
+      ]
+    },
+    "15": { 
+      name: "Váy đen luxury", 
+      price:"250.000đ", 
+      img: "imge/202.webp",
+      smallImgs: [
+        "imge/74.webp",
+        "imge/74.webp",
+        "imge/75.webp",
+        "imge/76.webp"
+      ]
+    },
+    "16": { 
+      name: "Chân Váy ViLa", 
+      price: "299.000đ", 
+      img: "imge/295.webp",
+      smallImgs: [
+        "imge/78.webp",
+        "imge/79.webp",
+        "imge/80.webp",
+        "imge/82.webp"
+      ]
+    },
+
+  };
+
+  // Đọc id từ URL
+  const params = new URLSearchParams(window.location.search);
+  const id = params.get("id");
+
+  console.log("ID từ URL:", id); // Debug
+
+  const product = products[id];
+
+  if (product) {
+    // Cập nhật ảnh lớn
+    if (MainImg) {
+      MainImg.src = product.img;
+      MainImg.alt = product.name;
+    }
+
+    // Cập nhật tên và giá
+    const nameEl = document.getElementById("product-name");
+    if (nameEl) nameEl.textContent = product.name;
+
+    const priceEl = document.getElementById("product-price");
+    if (priceEl) priceEl.textContent = product.price;
+
+    // === PHẦN QUAN TRỌNG: Chỉ cập nhật src của ảnh nhỏ hiện có (không xóa/tạo mới) ===
+    const smallImgsElements = document.getElementsByClassName("small-img");
+    if (smallImgsElements.length > 0 && product.smallImgs) {
+      const numImages = Math.min(smallImgsElements.length, product.smallImgs.length);
+      for (let i = 0; i < numImages; i++) {
+        smallImgsElements[i].src = product.smallImgs[i];
+        smallImgsElements[i].alt = `${product.name} - Ảnh ${i + 1}`;
+      }
+    }
+
+    document.title = product.name + " - Fashion Luxury Store";
+  } else {
+    console.log("Không tìm thấy sản phẩm với id:", id);
+    const details = document.getElementById("product-details");
+    if (details) {
+      details.innerHTML = '<h2 style="color:red; text-align:center;">Sản phẩm không tồn tại!</h2>';
+    }
+  }
+  const priceEl = document.getElementById("product-price");
+
+</script>
+
+
+
+
+
+<script src="js/cart.js"></script>
+<script src="js/product.js"></script>
+
+  </body>
+</html>
